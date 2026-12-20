@@ -3,8 +3,7 @@
 <p align="center">
   <a href="https://qorienta.com/developers"><strong>Developers</strong></a> &nbsp; · &nbsp;
   <a href="https://qorienta.com/research"><strong>Research</strong></a> &nbsp; · &nbsp;
-  <a href="https://qorienta.com/lab"><strong>Interactive lab</strong></a> &nbsp; · &nbsp;
-  <a href="https://qorienta.com/trust/disclosure"><strong>Security</strong></a>
+  <a href="https://qorienta.com/lab"><strong>Interactive lab</strong></a>
 </p>
 
 ### [ML-KEM sizing SDK](https://github.com/QORIENTA/QORIENTA)
