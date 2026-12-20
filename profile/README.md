@@ -12,9 +12,16 @@ QORIENTA is an independent research lab. We study how post-quantum cryptography 
 
 ### Developer tools
 
-[**ML-KEM sizing SDK**](https://github.com/QORIENTA/QORIENTA) · [Download v1.0.0](https://github.com/QORIENTA/QORIENTA/releases/tag/v1.0.0) · [API guide](https://github.com/QORIENTA/QORIENTA/blob/main/docs/API.md) · [Test results](https://github.com/QORIENTA/QORIENTA/actions/workflows/ci.yml)
+[**ML-KEM sizing SDK**](https://github.com/QORIENTA/QORIENTA) · [Download v1.1.0](https://github.com/QORIENTA/QORIENTA/releases/tag/v1.1.0) · [API guide](https://github.com/QORIENTA/QORIENTA/blob/main/docs/API.md) · [Test results](https://github.com/QORIENTA/QORIENTA/actions/workflows/ci.yml)
 
 Will a public key and ciphertext fit in 3,072 bytes? In our ML-KEM-768 JSON example, the raw format leaves **8 bytes free**. Wrapping the key in SPKI before Base64 encoding puts the record **20 bytes over** the limit. [Try the calculator](https://qorienta.com/developers#playground).
+
+**Try a change.** Add a version field in the [local JSON calculator](https://qorienta.com/developers#envelope). The 8-byte margin becomes a 4-byte overrun. Reproduce the comparison with [Python](https://github.com/QORIENTA/QORIENTA/blob/main/example.py) or [Go](https://github.com/QORIENTA/QORIENTA/blob/main/example.go).
+
+| Project | What you can do | Start here |
+| --- | --- | --- |
+| [Quantum Security Toolkit](https://github.com/QORIENTA/quantum-security-toolkit) | Prioritize a synthetic migration inventory, test byte budgets and export a report. | [Open toolkit](https://qorienta.com/toolkit) |
+| [Record size benchmarks](https://github.com/QORIENTA/quantum-security-benchmarks) | Reproduce six raw and SPKI comparisons across three ML-KEM variants. | [Chart and data](https://qorienta.com/developers#benchmarks) |
 
 ### Featured projects
 
@@ -25,11 +32,11 @@ Will a public key and ciphertext fit in 3,072 bytes? In our ML-KEM-768 JSON exam
 - **[Quantum computer in 3D](https://github.com/QORIENTA/quantum-computer-3d)** · [Explore the model](https://qorienta.com/lab/quantum-computer)  
   Isolate 12 components and trace the signal path to the qubit chip.
 - **[SatoshiQuantum](https://github.com/QORIENTA/satoshiquantum-simulator)** · [Run the simulator](https://qorienta.com/lab/simulator)  
-  Simulate a three-of-five approval decision against a deadline.
+  Take nodes offline and replay the same timeline under two approval policies.
 
 ### Research and engineering
 
-[Research library](https://qorienta.com/research) · [Engineering roadmap](https://github.com/QORIENTA/.github/blob/main/ROADMAP.md) · [Contributing](https://github.com/QORIENTA/.github/blob/main/CONTRIBUTING.md) · [Support](https://github.com/QORIENTA/.github/blob/main/SUPPORT.md)
+[Engineering updates](https://qorienta.com/engineering) · [Leadership](https://qorienta.com/company/leadership/khaled-a-kamel) · [Research library](https://qorienta.com/research) · [Engineering roadmap](https://github.com/QORIENTA/.github/blob/main/ROADMAP.md) · [Contributing](https://github.com/QORIENTA/.github/blob/main/CONTRIBUTING.md) · [Support](https://github.com/QORIENTA/.github/blob/main/SUPPORT.md)
 
 ### Security and disclosure
 
