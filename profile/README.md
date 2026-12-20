@@ -20,11 +20,12 @@ Will a public key and ciphertext fit in 3,072 bytes? In our ML-KEM-768 JSON exam
 
 [![Browser lab key timer, 3D cryostat cutaway and three simulated approvals](https://raw.githubusercontent.com/QORIENTA/.github/main/lab-previews.png)](https://qorienta.com/lab)
 
-| Project | What you can try | Demo |
-| --- | --- | --- |
-| [Quantum Lab](https://github.com/QORIENTA/quantum-lab) | Test a key before and after expiry. Inspect random bytes in your browser. | [Open lab](https://qorienta.com/lab/expiry) |
-| [Quantum computer in 3D](https://github.com/QORIENTA/quantum-computer-3d) | Isolate 12 components and trace the signal path to the qubit chip. | [Explore model](https://qorienta.com/lab/quantum-computer) |
-| [SatoshiQuantum](https://github.com/QORIENTA/satoshiquantum-simulator) | Simulate a three-of-five approval decision against a deadline. | [Run simulation](https://qorienta.com/lab/simulator) |
+- **[Quantum Lab](https://github.com/QORIENTA/quantum-lab)** · [Try the lab](https://qorienta.com/lab/expiry)  
+  Test a key before and after expiry. Inspect random bytes in your browser.
+- **[Quantum computer in 3D](https://github.com/QORIENTA/quantum-computer-3d)** · [Explore the model](https://qorienta.com/lab/quantum-computer)  
+  Isolate 12 components and trace the signal path to the qubit chip.
+- **[SatoshiQuantum](https://github.com/QORIENTA/satoshiquantum-simulator)** · [Run the simulator](https://qorienta.com/lab/simulator)  
+  Simulate a three-of-five approval decision against a deadline.
 
 ### Research and engineering
 
